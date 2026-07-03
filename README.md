@@ -1,3 +1,57 @@
+# Scan YouTube (YouTube AI Video Analytics System)
+
+A system to scan YouTube channels, fetch videos, analyze transcripts using AI, and save results to a local database.
+
+## Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone git@github.com:tungvt93/scan_youtube.git
+   cd scan_youtube
+   ```
+
+2. **Set up a virtual environment:**
+   ```bash
+   python -m venv venv
+   # On Windows:
+   .\venv\Scripts\activate
+   # On macOS/Linux:
+   source venv/bin/activate
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Environment Variables:**
+   Copy `.env.example` to `.env` and fill in your API keys:
+   ```bash
+   cp .env.example .env
+   ```
+
+5. **Initialize the Database:**
+   ```bash
+   python src/setup_db.py
+   ```
+
+## Usage
+
+- **Manual Scan:**
+  ```bash
+  python src/manual_scanner.py
+  ```
+- **Run Scheduler:**
+  ```bash
+  python src/scheduler.py
+  ```
+- **View Dashboard:**
+  ```bash
+  streamlit run src/dashboard.py
+  ```
+
+---
+
 # repository-harness
 
 Turn any software repo into an agent-ready workspace.
